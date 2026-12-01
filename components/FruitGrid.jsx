@@ -1,0 +1,9 @@
+"use client";
+import {useState} from "react";
+import {fruits} from "../lib/content";
+const filters=[["All Fruits","all"],["Vitamin C","vitamin-c"],["Fiber","fiber"],["Hydration","hydration"],["Sweet","sweet"],["Tangy","tangy"]];
+export default function FruitGrid({preview=false}){
+const [filter,setFilter]=useState("all"),[expanded,setExpanded]=useState({});
+const items=preview?fruits.slice(0,3):fruits.filter(f=>filter==="all"||f.tags.includes(filter));
+return <>{!preview&&<div className="flex flex-wrap gap-2 mb-8">{filters.map(([label,value])=><button key={value} aria-pressed={filter===value} onClick={()=>setFilter(value)} className={`rounded-full px-5 py-2 font-bold text-sm transition ${filter===value?"bg-primary text-surface":"bg-surface-container hover:bg-soft-pear"}`}>{label}</button>)}</div>}<div className={`grid gap-6 sm:grid-cols-2 ${preview?"lg:grid-cols-3":"lg:grid-cols-4"}`}>{items.map(f=><article key={f.name} className={`tile group ${f.color} page-enter`}><div className="aspect-square rounded-2xl overflow-hidden"><img src={f.image} alt={f.name} className="w-full h-full object-cover transition duration-500 group-hover:scale-105 group-hover:rotate-1" loading="lazy"/></div><h3 className="font-display font-bold text-2xl mt-5">{f.name}</h3><p className="text-sm mt-2">{f.flavor}</p>{!preview&&<><button aria-expanded={!!expanded[f.name]} onClick={()=>setExpanded(s=>({...s,[f.name]:!s[f.name]}))} className="mt-4 font-bold text-sm underline">{expanded[f.name]?"Close":"What's inside?"} {expanded[f.name]?"−":"+"}</button><div className={`accordion-body ${expanded[f.name]?"open":""}`}><div className="mt-3 rounded-xl bg-surface/80 p-4 text-sm"><p>{f.benefit}</p><p className="mt-2"><strong>Perfect for:</strong> {f.fit}</p></div></div></>}</article>)}</div></>;
+}
