@@ -25,18 +25,18 @@ export default function Hero(){const art=useRef(null);function move(e){if(window
 <span className={"font-bold text-xs uppercase tracking-[0.18em]"}>{"A little goodness every day"}</span>
 </div>
 
-<h1 className={"hero-enter-2 font-display font-black text-5xl sm:text-6xl md:text-7xl lg:text-[84px] leading-[1.02] tracking-tight"}>
+<h1 className={"hero-enter-2 font-display font-black text-4xl sm:text-6xl md:text-7xl lg:text-[84px] leading-[1.02] tracking-tight"}>
 <span className={"text-surface block"}>{"Good fruit."}</span>
 <span className={"text-mango-yellow italic font-normal block drop-shadow-sm"}>{"Better days."}</span>
 </h1>
 <p className={"hero-enter-3 font-body text-lg md:text-xl text-surface-dim/90 max-w-xl leading-relaxed"}>{"\n              Fresh fruit boxes, picked for your taste and your everyday rhythm.\n            "}</p>
 
-<div className={"hero-enter-4 flex flex-wrap items-center gap-4 pt-2"}>
-<Link className={"group inline-flex items-center gap-3 bg-mango-yellow hover:bg-[#ffb92b] text-primary px-8 py-4 rounded-full font-bold text-base shadow-[0_8px_24px_rgba(255,200,87,0.35)] hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 active:scale-95"} href={"/quiz"}>
+<div className={"hero-enter-4 flex w-full flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 pt-2"}>
+<Link className={"group inline-flex justify-center items-center gap-3 bg-mango-yellow hover:bg-[#ffb92b] text-primary px-5 sm:px-8 py-4 rounded-full font-bold text-sm sm:text-base shadow-[0_8px_24px_rgba(255,200,87,0.35)] hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 active:scale-95"} href={"/quiz"}>
 <span>{"Find My Fruit Match"}</span>
 <HiOutlineArrowRight className="text-[20px] group-hover:translate-x-1.5 transition-transform duration-200" aria-hidden="true"/>
 </Link>
-<Link className={"group inline-flex items-center gap-2 px-7 py-4 rounded-full bg-primary-container/80 hover:bg-dark-forest text-surface font-semibold text-base border border-surface/15 hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 active:scale-95"} href={"/fresh-picks"}>
+<Link className={"group inline-flex justify-center items-center gap-2 px-5 sm:px-7 py-4 rounded-full bg-primary-container/80 hover:bg-dark-forest text-surface font-semibold text-sm sm:text-base border border-surface/15 hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 active:scale-95"} href={"/fresh-picks"}>
 <span>{"This Week's Harvest"}</span>
 <HiOutlineArrowDown className="text-[18px] group-hover:translate-y-1 transition-transform duration-200" aria-hidden="true"/>
 </Link>

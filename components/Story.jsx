@@ -1,7 +1,7 @@
 import Link from "next/link";
 import {HiOutlineArrowUpRight,HiOutlineFaceFrown,HiOutlineHeart} from "react-icons/hi2";
 import {MdOutlineDeleteOutline,MdOutlineAlarmOff} from "react-icons/md";
-export default function Story(){return (<section className={"max-w-[1320px] mx-auto px-5 lg:px-12 py-20 lg:py-28"} id={"story"}>
+export default function Story(){return (<section className={"max-w-[1320px] mx-auto px-4 sm:px-5 lg:px-12 py-12 sm:py-16 lg:py-28"} id={"story"}>
 <div className={"flex flex-col gap-12"}>
 
 <div className={"flex flex-col md:flex-row md:items-end justify-between gap-6"}>
