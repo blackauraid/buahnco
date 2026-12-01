@@ -2,6 +2,9 @@
 import Link from "next/link";
 import {useRef} from "react";
 import HeroMedia from "./HeroMedia";
+import {HiOutlineArrowRight,HiOutlineArrowDown,HiOutlineSparkles,HiOutlineSun} from "react-icons/hi2";
+import {MdOutlineSpa,MdOutlineSoap} from "react-icons/md";
+import {HiBadgeCheck} from "react-icons/hi";
 export default function Hero(){const art=useRef(null);function move(e){if(window.matchMedia("(prefers-reduced-motion: reduce)").matches||!art.current)return;const r=e.currentTarget.getBoundingClientRect();art.current.style.transform=`translate3d(${((e.clientX-r.left)/r.width-.5)*16}px,${((e.clientY-r.top)/r.height-.5)*16}px,0)`;}function reset(){if(art.current)art.current.style.transform="";}return (<section className={"relative bg-primary text-surface overflow-hidden pt-8 pb-20 lg:pt-16 lg:pb-32"} id={"hero-section"} onMouseMove={move} onMouseLeave={reset}>
 
 <div className={"absolute -top-20 -left-20 w-[480px] h-[480px] bg-primary-container/60 rounded-full blur-3xl pointer-events-none"}></div>
@@ -18,7 +21,7 @@ export default function Hero(){const art=useRef(null);function move(e){if(window
 <div className={"lg:col-span-6 flex flex-col items-start gap-6"}>
 
 <div className={"hero-enter-1 inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#1e4d3f] border border-mango-yellow/30 text-mango-yellow shadow-inner"}>
-<span className={"material-symbols-outlined text-[18px]"}>{"verified"}</span>
+<HiBadgeCheck className="text-[18px]" aria-hidden="true"/>
 <span className={"font-bold text-xs uppercase tracking-[0.18em]"}>{"A little goodness every day"}</span>
 </div>
 
@@ -31,11 +34,11 @@ export default function Hero(){const art=useRef(null);function move(e){if(window
 <div className={"hero-enter-4 flex flex-wrap items-center gap-4 pt-2"}>
 <Link className={"group inline-flex items-center gap-3 bg-mango-yellow hover:bg-[#ffb92b] text-primary px-8 py-4 rounded-full font-bold text-base shadow-[0_8px_24px_rgba(255,200,87,0.35)] hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 active:scale-95"} href={"/quiz"}>
 <span>{"Find My Fruit Match"}</span>
-<span className={"material-symbols-outlined text-[20px] group-hover:translate-x-1.5 transition-transform duration-200"}>{"arrow_forward"}</span>
+<HiOutlineArrowRight className="text-[20px] group-hover:translate-x-1.5 transition-transform duration-200" aria-hidden="true"/>
 </Link>
 <Link className={"group inline-flex items-center gap-2 px-7 py-4 rounded-full bg-primary-container/80 hover:bg-dark-forest text-surface font-semibold text-base border border-surface/15 hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 active:scale-95"} href={"/fresh-picks"}>
 <span>{"This Week's Harvest"}</span>
-<span className={"material-symbols-outlined text-[18px] group-hover:translate-y-1 transition-transform duration-200"}>{"keyboard_double_arrow_down"}</span>
+<HiOutlineArrowDown className="text-[18px] group-hover:translate-y-1 transition-transform duration-200" aria-hidden="true"/>
 </Link>
 </div>
 
@@ -66,7 +69,7 @@ export default function Hero(){const art=useRef(null);function move(e){if(window
 
 <div className={"absolute -top-6 -left-4 sm:-left-6 bg-surface text-primary p-3 sm:p-4 rounded-2xl shadow-2xl flex items-center gap-3 z-30 sticker-border transform -rotate-3 hover:rotate-0 hover:scale-105 transition-all duration-300 badge-float-1"}>
 <div className={"w-10 h-10 rounded-xl bg-surface-melon flex items-center justify-center text-primary"}>
-<span className={"material-symbols-outlined text-[24px]"}>{"potted_plant"}</span>
+<MdOutlineSpa className="text-[24px]" aria-hidden="true"/>
 </div>
 <div>
 <p className={"text-[10px] font-extrabold uppercase tracking-widest text-on-surface-variant"}>{"Good mood food"}</p>
@@ -76,7 +79,7 @@ export default function Hero(){const art=useRef(null);function move(e){if(window
 
 <div className={"absolute -bottom-6 -right-4 sm:-right-6 bg-mango-yellow text-primary p-3 sm:p-4 rounded-2xl shadow-2xl flex items-center gap-3 z-30 sticker-border transform rotate-4 hover:rotate-0 hover:scale-105 transition-all duration-300 badge-float-2"}>
 <div className={"w-10 h-10 rounded-xl bg-primary text-mango-yellow flex items-center justify-center"}>
-<span className={"material-symbols-outlined text-[24px]"}>{"clean_hands"}</span>
+<MdOutlineSoap className="text-[24px]" aria-hidden="true"/>
 </div>
 <div>
 <p className={"font-display font-black text-base leading-tight"}>{"Naturally fruity"}</p>
@@ -85,7 +88,7 @@ export default function Hero(){const art=useRef(null);function move(e){if(window
 </div>
 
 <div className={"absolute top-1/4 -right-6 w-12 h-12 rounded-full bg-papaya-peach flex items-center justify-center text-primary shadow-lg z-30 rotate-slow border-2 border-surface"}>
-<span className={"material-symbols-outlined text-[24px]"}>{"sunny"}</span>
+<HiOutlineSun className="text-[24px]" aria-hidden="true"/>
 </div>
 </div>
 </div>

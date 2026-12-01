@@ -1,4 +1,6 @@
 import Link from "next/link";
+import {HiOutlineArrowUpRight,HiOutlineFaceFrown,HiOutlineHeart} from "react-icons/hi2";
+import {MdOutlineDeleteOutline,MdOutlineAlarmOff} from "react-icons/md";
 export default function Story(){return (<section className={"max-w-[1320px] mx-auto px-5 lg:px-12 py-20 lg:py-28"} id={"story"}>
 <div className={"flex flex-col gap-12"}>
 
@@ -9,7 +11,7 @@ export default function Story(){return (<section className={"max-w-[1320px] mx-a
 </div>
 <Link className={"inline-flex items-center gap-2 text-primary font-bold text-base hover:text-secondary transition-colors group active:scale-95"} href={"/fresh-picks"}>
 <span>{"Explore our fruit picks"}</span>
-<span className={"material-symbols-outlined text-[20px] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"}>{"north_east"}</span>
+<HiOutlineArrowUpRight className="text-[20px] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" aria-hidden="true"/>
 </Link>
 </div>
 
@@ -23,11 +25,11 @@ export default function Story(){return (<section className={"max-w-[1320px] mx-a
 
 <div className={"flex flex-wrap gap-2.5 pt-2"}>
 <span className={"inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface text-secondary text-xs font-bold border border-secondary/20 shadow-xs hover:scale-105 transition-transform"}>
-<span className={"material-symbols-outlined text-[16px]"}>{"sentiment_dissatisfied"}</span>{"\n                  Busy afternoons\n                "}</span>
+<HiOutlineFaceFrown className="text-[16px]" aria-hidden="true"/>{"\n                  Busy afternoons\n                "}</span>
 <span className={"inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface text-secondary text-xs font-bold border border-secondary/20 shadow-xs hover:scale-105 transition-transform"}>
-<span className={"material-symbols-outlined text-[16px]"}>{"delete_outline"}</span>{"\n                  Forgotten fruit\n                "}</span>
+<MdOutlineDeleteOutline className="text-[16px]" aria-hidden="true"/>{"\n                  Forgotten fruit\n                "}</span>
 <span className={"inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface text-secondary text-xs font-bold border border-secondary/20 shadow-xs hover:scale-105 transition-transform"}>
-<span className={"material-symbols-outlined text-[16px]"}>{"alarm_off"}</span>{"\n                  No time to prep\n                "}</span>
+<MdOutlineAlarmOff className="text-[16px]" aria-hidden="true"/>{"\n                  No time to prep\n                "}</span>
 </div>
 </div>
 
@@ -40,7 +42,7 @@ export default function Story(){return (<section className={"max-w-[1320px] mx-a
 <h3 className={"font-display font-bold text-2xl text-primary"}>{"Tailored Fruit Rituals"}</h3>
 <p className={"font-body text-base text-on-surface-variant leading-relaxed"}>{"\n                  Buah&Co. makes fruit part of your everyday routine with ready-to-enjoy fruit boxes and personalized choices.\n                "}</p>
 <div className={"inline-flex items-center gap-2 bg-primary text-surface font-bold text-xs uppercase tracking-wider px-4 py-2 rounded-full shadow-xs"}>
-<span className={"material-symbols-outlined text-[16px] text-mango-yellow"}>{"volunteer_activism"}</span>
+<HiOutlineHeart className="text-[16px] text-mango-yellow" aria-hidden="true"/>
 <span>{"Curated with intentional love"}</span>
 </div>
 </div>

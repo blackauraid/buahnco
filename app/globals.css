@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Material+Symbols+Outlined&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -16,21 +16,6 @@
     }
     
     
-    /* Gentle marquee animation */
-    @keyframes buahMarquee {
-      0% { transform: translate3d(0%, 0, 0); }
-      100% { transform: translate3d(-50%, 0, 0); }
-    }
-    .animate-marquee {
-      display: flex;
-      width: max-content;
-      will-change: transform;
-      animation: buahMarquee 26s linear infinite;
-    }
-    .animate-marquee:hover {
-      animation-play-state: paused;
-    }
-
     /* Soft & Bouncy Float Keyframes */
     @keyframes gentleFloat {
       0%, 100% { transform: translateY(0px) rotate(0deg); }
@@ -156,7 +141,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .animate-marquee, .float-slow, .float-reverse, .badge-float-1, .badge-float-2, .rotate-slow, .bounce-gentle, .path-traveler {
+      .float-slow, .float-reverse, .badge-float-1, .badge-float-2, .rotate-slow, .bounce-gentle, .path-traveler {
         animation: none !important;
       }
       .reveal-on-scroll {
@@ -172,7 +157,6 @@
   
 
 body{font-family:"DM Sans",sans-serif;background:#fff8ef;color:#173f32}
-.material-symbols-outlined{font-family:"Material Symbols Outlined";font-weight:normal;font-style:normal;display:inline-block;line-height:1;letter-spacing:normal;white-space:nowrap;font-feature-settings:"liga";-webkit-font-smoothing:antialiased}
 .wrap{@apply mx-auto max-w-[1320px] px-5 lg:px-12}
 .section{@apply py-12 md:py-20}
 .headline{@apply font-display text-4xl md:text-6xl font-black tracking-tight text-primary}
